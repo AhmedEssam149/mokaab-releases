@@ -14,7 +14,7 @@
 
 ## لماذا مكعّب؟
 
-- **🎮 كل درس لعبة** — ٢٨ نوعًا من الأنشطة: اسحب، صِل، رتّب، صنّف، أكمل، اكتب، كلمات متقاطعة، الساعة، الكسور…
+- **🎮 كل درس لعبة** — ٢٤ نوعًا من الأنشطة: اسحب، صِل، رتّب، صنّف، أكمل، اكتب، كلمات متقاطعة، الساعة، الكسور…
 - **🧊 كيوب يردّ فورًا** — الإجابة تُراجَع في نفس اللحظة: خطأ؟ يشرح لماذا. صواب؟ يشجّع وينتقل للخطوة التالية.
 - **📈 المعلم يرى تقدّم كل طالب** — مكعّب يراجع الإجابات وحده، ويسجّل النجوم وكل محاولة.
 - **🔒 بيانات الأطفال داخل المدرسة** — قاعدة بيانات مشفّرة على جهاز المدرسة، لا خوادم خارجية ولا اشتراك سحابي.
@@ -61,7 +61,7 @@ every step. Teachers make their own lessons and follow every child's progress. I
 **[⬇ Download the latest version](https://github.com/AhmedEssam149/mokaab-releases/releases/latest)**
 
 ## Why Mokaab
-- **28 activity kinds** — drag, match, order, sort, fill in, type, crosswords, clock, fractions…
+- **24 activity kinds** — drag, match, order, sort, fill in, type, crosswords, clock, fractions…
 - **Instant feedback from Kube** — every answer is checked at once and every attempt is recorded for the teacher.
 - **Every child's progress** — finished lessons, stars and attempts, seen by the teacher at a glance.
 - **Lesson maker** — teachers build, preview and share their own lessons and question banks.
